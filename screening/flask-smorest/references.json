@@ -1,0 +1,68 @@
+{
+  "repository": "flask-smorest",
+  "revision": "02e9e84def5ace80522c76b830fbef9930a28771",
+  "suite": "scripted stable reference tests",
+  "participant_sessions": 0,
+  "references": {
+    "correct": {
+      "initial": {
+        "executed": 2,
+        "status": "pass",
+        "failures": []
+      },
+      "rerun": {
+        "executed": 2,
+        "status": "pass",
+        "failures": []
+      }
+    },
+    "primary": {
+      "initial": {
+        "executed": 2,
+        "status": "fail",
+        "failures": [
+          {
+            "selector": "tests/test_pagination.py::TestPagination::test_pagination_max_page_size[app_fixture0-AppConfig-1000]",
+            "assertion": "assert 400 == 422",
+            "site": "tests/test_pagination.py:309"
+          }
+        ]
+      },
+      "rerun": {
+        "executed": 2,
+        "status": "fail",
+        "failures": [
+          {
+            "selector": "tests/test_pagination.py::TestPagination::test_pagination_max_page_size[app_fixture0-AppConfig-1000]",
+            "assertion": "assert 400 == 422",
+            "site": "tests/test_pagination.py:309"
+          }
+        ]
+      }
+    },
+    "secondary": {
+      "initial": {
+        "executed": 2,
+        "status": "fail",
+        "failures": [
+          {
+            "selector": "tests/test_blueprint.py::TestBlueprint::test_blueprint_pagination_documents_error_response[AppConfig-2.0-400]",
+            "site": "tests/test_blueprint.py:722",
+            "assertion": "KeyError: '400'"
+          }
+        ]
+      },
+      "rerun": {
+        "executed": 2,
+        "status": "fail",
+        "failures": [
+          {
+            "selector": "tests/test_blueprint.py::TestBlueprint::test_blueprint_pagination_documents_error_response[AppConfig-2.0-400]",
+            "site": "tests/test_blueprint.py:722",
+            "assertion": "KeyError: '400'"
+          }
+        ]
+      }
+    }
+  }
+}

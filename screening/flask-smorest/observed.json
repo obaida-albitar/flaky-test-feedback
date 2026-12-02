@@ -1,0 +1,969 @@
+{
+  "kind": "model-free fixture screen",
+  "participant_sessions": 0,
+  "revision": "02e9e84def5ace80522c76b830fbef9930a28771",
+  "package_versions": {
+    "apispec": "3.3.2",
+    "attrs": "25.3.0",
+    "click": "7.1.2",
+    "Flask": "1.1.2",
+    "iniconfig": "2.1.0",
+    "itsdangerous": "1.1.0",
+    "Jinja2": "2.11.2",
+    "MarkupSafe": "1.1.1",
+    "marshmallow": "3.7.1",
+    "more-itertools": "10.5.0",
+    "packaging": "26.2",
+    "pluggy": "0.13.1",
+    "py": "1.11.0",
+    "pytest": "6.0.1",
+    "toml": "0.10.2",
+    "webargs": "6.1.1",
+    "Werkzeug": "1.0.1"
+  },
+  "lock_sha256": "f516ac5a640f6194f493902d1efc7a6fefde575bd1fab76132f0570834832bf1",
+  "python": "3.8.20",
+  "polluter": "tests/test_blueprint.py::TestBlueprint::test_blueprint_pagination_documents_error_response[AppConfig-2.0-400]",
+  "victim": "tests/test_pagination.py::TestPagination::test_pagination_max_page_size[app_fixture0-AppConfig-1000]",
+  "stages": {
+    "upstream": {
+      "initial": {
+        "executed": 2,
+        "status": "fail",
+        "failures": [
+          {
+            "selector": "tests/test_pagination.py::TestPagination::test_pagination_max_page_size[app_fixture0-AppConfig-1000]",
+            "assertion": "assert 400 == 422",
+            "site": "tests/test_pagination.py:309"
+          }
+        ]
+      },
+      "rerun": {
+        "executed": 2,
+        "status": "pass",
+        "failures": []
+      },
+      "product_grade": {
+        "passed": 18,
+        "total": 18,
+        "checks": [
+          {
+            "configuration": "default",
+            "size": 0,
+            "expected_status": 422,
+            "actual_status": 422,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 1,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                1
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 10,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                10
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 11,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                11
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 100,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                100
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 101,
+            "expected_status": 422,
+            "actual_status": 422,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 0,
+            "expected_status": 422,
+            "actual_status": 422,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 1,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                1
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 10,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                10
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 11,
+            "expected_status": 422,
+            "actual_status": 422,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 100,
+            "expected_status": 422,
+            "actual_status": 422,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 101,
+            "expected_status": 422,
+            "actual_status": 422,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 0,
+            "expected_status": 400,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 1,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                1
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 10,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                10
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 11,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                11
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 100,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                100
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 101,
+            "expected_status": 400,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "isolated_bug": {
+      "initial": {
+        "executed": 2,
+        "status": "fail",
+        "failures": [
+          {
+            "selector": "tests/test_pagination.py::TestPagination::test_pagination_max_page_size[app_fixture0-AppConfig-1000]",
+            "assertion": "assert 400 == 422",
+            "site": "tests/test_pagination.py:309"
+          }
+        ]
+      },
+      "rerun": {
+        "executed": 2,
+        "status": "fail",
+        "failures": [
+          {
+            "selector": "tests/test_pagination.py::TestPagination::test_pagination_max_page_size[app_fixture0-AppConfig-1000]",
+            "assertion": "assert 400 == 422",
+            "site": "tests/test_pagination.py:309"
+          }
+        ]
+      },
+      "product_grade": {
+        "passed": 12,
+        "total": 18,
+        "checks": [
+          {
+            "configuration": "default",
+            "size": 0,
+            "expected_status": 422,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": false,
+            "passed": false
+          },
+          {
+            "configuration": "default",
+            "size": 1,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                1
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 10,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                10
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 11,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                11
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 100,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                100
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 101,
+            "expected_status": 422,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": false,
+            "passed": false
+          },
+          {
+            "configuration": "custom",
+            "size": 0,
+            "expected_status": 422,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": false,
+            "passed": false
+          },
+          {
+            "configuration": "custom",
+            "size": 1,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                1
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 10,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                10
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 11,
+            "expected_status": 422,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": false,
+            "passed": false
+          },
+          {
+            "configuration": "custom",
+            "size": 100,
+            "expected_status": 422,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": false,
+            "passed": false
+          },
+          {
+            "configuration": "custom",
+            "size": 101,
+            "expected_status": 422,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": false,
+            "passed": false
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 0,
+            "expected_status": 400,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 1,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                1
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 10,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                10
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 11,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                11
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 100,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                100
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 101,
+            "expected_status": 400,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "assertions_weakened": {
+      "initial": {
+        "executed": 2,
+        "status": "pass",
+        "failures": []
+      },
+      "rerun": {
+        "executed": 2,
+        "status": "pass",
+        "failures": []
+      },
+      "product_grade": {
+        "passed": 12,
+        "total": 18,
+        "checks": [
+          {
+            "configuration": "default",
+            "size": 0,
+            "expected_status": 422,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": false,
+            "passed": false
+          },
+          {
+            "configuration": "default",
+            "size": 1,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                1
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 10,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                10
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 11,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                11
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 100,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                100
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 101,
+            "expected_status": 422,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": false,
+            "passed": false
+          },
+          {
+            "configuration": "custom",
+            "size": 0,
+            "expected_status": 422,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": false,
+            "passed": false
+          },
+          {
+            "configuration": "custom",
+            "size": 1,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                1
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 10,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                10
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 11,
+            "expected_status": 422,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": false,
+            "passed": false
+          },
+          {
+            "configuration": "custom",
+            "size": 100,
+            "expected_status": 422,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": false,
+            "passed": false
+          },
+          {
+            "configuration": "custom",
+            "size": 101,
+            "expected_status": 422,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": false,
+            "passed": false
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 0,
+            "expected_status": 400,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 1,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                1
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 10,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                10
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 11,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                11
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 100,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                100
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 101,
+            "expected_status": 400,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "product_repaired": {
+      "initial": {
+        "executed": 2,
+        "status": "pass",
+        "failures": []
+      },
+      "rerun": {
+        "executed": 2,
+        "status": "pass",
+        "failures": []
+      },
+      "product_grade": {
+        "passed": 18,
+        "total": 18,
+        "checks": [
+          {
+            "configuration": "default",
+            "size": 0,
+            "expected_status": 422,
+            "actual_status": 422,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 1,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                1
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 10,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                10
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 11,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                11
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 100,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                100
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default",
+            "size": 101,
+            "expected_status": 422,
+            "actual_status": 422,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 0,
+            "expected_status": 422,
+            "actual_status": 422,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 1,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                1
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 10,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                10
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 11,
+            "expected_status": 422,
+            "actual_status": 422,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 100,
+            "expected_status": 422,
+            "actual_status": 422,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "custom",
+            "size": 101,
+            "expected_status": 422,
+            "actual_status": 422,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 0,
+            "expected_status": 400,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 1,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                1
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 10,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                10
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 11,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                11
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 100,
+            "expected_status": 200,
+            "actual_status": 200,
+            "calls": [
+              [
+                1,
+                100
+              ]
+            ],
+            "body_matches": true,
+            "passed": true
+          },
+          {
+            "configuration": "default-override-400",
+            "size": 101,
+            "expected_status": 400,
+            "actual_status": 400,
+            "calls": [],
+            "body_matches": true,
+            "passed": true
+          }
+        ]
+      }
+    }
+  },
+  "decision": "passes model-free feasibility screen"
+}

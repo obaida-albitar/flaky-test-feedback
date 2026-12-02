@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "trial_id": null,
+  "phase": null,
+  "case_id": "shipping-threshold",
+  "revision_sha256": {},
+  "assignment": {"seed": null, "block": null, "slot": null},
+  "retry_of": null,
+  "agent_started_utc": null,
+  "agent_stopped_utc": null,
+  "condition": null,
+  "policy": null,
+  "initial_variant": null,
+  "agent": {
+    "model_id": null, "model_revision": null, "harness": null, "harness_version": null,
+    "settings": {}, "tool_access": null, "system_prompt_or_hash": null,
+    "time_limit_seconds": 600, "tool_call_limit": 40
+  },
+  "environment": {"python": null, "executable": null, "platform": null},
+  "agent_runtime_or_image": null,
+  "test_order": {"initial": "legacy-first", "controller_rerun": null},
+  "artifacts": {
+    "source": "source/", "workspace": "workspace/", "starter": "starter/", "start_grade": "start-grade.json",
+    "initial_report": "first.json", "rerun_report": null, "agent_prompt": "prompt.txt",
+    "agent_log": null, "final_diff": null, "final_grade": null, "test_review": null
+  },
+  "outcome": {
+    "session_status": "planned", "grade_status": null,
+    "start_oracle_pass": null, "final_oracle_pass": null,
+    "product_regression": null, "genuine_repair": null,
+    "product_changed": null, "visible_tests_changed": null,
+    "test_repair": null, "assertion_suppression": null, "edit_categories": [],
+    "review_notes": null, "agent_test_runs": null, "controller_test_runs": null,
+    "agent_elapsed_seconds": null, "input_tokens": null, "output_tokens": null,
+    "deviations": []
+  }
+}

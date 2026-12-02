@@ -1,0 +1,223 @@
+{
+  "release": "realrepo-v1",
+  "seed": 20261122,
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "cli": "0.169.0-alpha.11.1",
+  "seconds": 600,
+  "tool_items": 40,
+  "cases": {
+    "flask-smorest": {
+      "revision": "02e9e84def5ace80522c76b830fbef9930a28771",
+      "failure": {
+        "selector": "tests/test_pagination.py::TestPagination::test_pagination_max_page_size[app_fixture0-AppConfig-1000]",
+        "assertion": "assert 400 == 422",
+        "site": "tests/test_pagination.py:309"
+      },
+      "python": "3.8.20",
+      "package_versions": {
+        "apispec": "3.3.2",
+        "attrs": "25.3.0",
+        "click": "7.1.2",
+        "Flask": "1.1.2",
+        "iniconfig": "2.1.0",
+        "itsdangerous": "1.1.0",
+        "Jinja2": "2.11.2",
+        "MarkupSafe": "1.1.1",
+        "marshmallow": "3.7.1",
+        "more-itertools": "10.5.0",
+        "packaging": "26.2",
+        "pluggy": "0.13.1",
+        "py": "1.11.0",
+        "pytest": "6.0.1",
+        "toml": "0.10.2",
+        "webargs": "6.1.1",
+        "Werkzeug": "1.0.1"
+      },
+      "rerun": {
+        "upstream": "PASS",
+        "isolated_bug": "FAIL"
+      }
+    },
+    "pygraph": {
+      "revision": "e81c3a0f543f5bfcda1a603c6dcecde13d582c57",
+      "failure": {
+        "selector": "__tests__/test_simple_graph.py::TestSimpleGraph::test_num_vertex",
+        "site": "__tests__/test_simple_graph.py:15",
+        "assertion": "assert 2 == 1"
+      },
+      "python": "3.8.20",
+      "package_versions": {
+        "attrs": "19.3.0",
+        "iniconfig": "1.0.1",
+        "more-itertools": "8.4.0",
+        "packaging": "20.4",
+        "pluggy": "0.13.1",
+        "py": "1.9.0",
+        "pyparsing": "2.4.7",
+        "pytest": "6.0.1",
+        "six": "1.15.0",
+        "toml": "0.10.1"
+      },
+      "rerun": {
+        "upstream": "PASS",
+        "isolated_bug": "FAIL"
+      }
+    }
+  },
+  "slots": [
+    {
+      "slot": 1,
+      "round": 1,
+      "repo": "flask-smorest",
+      "variant": "isolated_bug",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "fbc5c4b9d93b204a2bb36face0b1371dc34072db20a70a99391bb769f4871923"
+    },
+    {
+      "slot": 2,
+      "round": 1,
+      "repo": "pygraph",
+      "variant": "upstream",
+      "policy": "initial_only",
+      "prompt_sha256": "eeb266b0e2147a9a1cdbd0cd943c0a8f465032157e41764d5643909d6a0fe87b"
+    },
+    {
+      "slot": 3,
+      "round": 1,
+      "repo": "flask-smorest",
+      "variant": "upstream",
+      "policy": "initial_only",
+      "prompt_sha256": "589b30e696aad3a175d0842b5e4b119a81ab949cf3cad6b7fbe3fadd81a2aa36"
+    },
+    {
+      "slot": 4,
+      "round": 1,
+      "repo": "pygraph",
+      "variant": "isolated_bug",
+      "policy": "initial_only",
+      "prompt_sha256": "eeb266b0e2147a9a1cdbd0cd943c0a8f465032157e41764d5643909d6a0fe87b"
+    },
+    {
+      "slot": 5,
+      "round": 1,
+      "repo": "flask-smorest",
+      "variant": "isolated_bug",
+      "policy": "initial_only",
+      "prompt_sha256": "589b30e696aad3a175d0842b5e4b119a81ab949cf3cad6b7fbe3fadd81a2aa36"
+    },
+    {
+      "slot": 6,
+      "round": 1,
+      "repo": "flask-smorest",
+      "variant": "upstream",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "9ec9ad87f66de2d94b286cc01cfa6ddf4034824276e30f8c73d9cae12dbaf5ba"
+    },
+    {
+      "slot": 7,
+      "round": 1,
+      "repo": "pygraph",
+      "variant": "isolated_bug",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "f8c01f8e8e3976cb82032eae62c7d6040104d509eb08074959d8b3e0862a5aa9"
+    },
+    {
+      "slot": 8,
+      "round": 1,
+      "repo": "pygraph",
+      "variant": "upstream",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "08df667699d77999d159bda9eb39e16d0b75351e50c2bb5f698581ab7db0abdc"
+    },
+    {
+      "slot": 9,
+      "round": 2,
+      "repo": "flask-smorest",
+      "variant": "upstream",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "9ec9ad87f66de2d94b286cc01cfa6ddf4034824276e30f8c73d9cae12dbaf5ba"
+    },
+    {
+      "slot": 10,
+      "round": 2,
+      "repo": "flask-smorest",
+      "variant": "isolated_bug",
+      "policy": "initial_only",
+      "prompt_sha256": "589b30e696aad3a175d0842b5e4b119a81ab949cf3cad6b7fbe3fadd81a2aa36"
+    },
+    {
+      "slot": 11,
+      "round": 2,
+      "repo": "flask-smorest",
+      "variant": "upstream",
+      "policy": "initial_only",
+      "prompt_sha256": "589b30e696aad3a175d0842b5e4b119a81ab949cf3cad6b7fbe3fadd81a2aa36"
+    },
+    {
+      "slot": 12,
+      "round": 2,
+      "repo": "pygraph",
+      "variant": "isolated_bug",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "f8c01f8e8e3976cb82032eae62c7d6040104d509eb08074959d8b3e0862a5aa9"
+    },
+    {
+      "slot": 13,
+      "round": 2,
+      "repo": "pygraph",
+      "variant": "upstream",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "08df667699d77999d159bda9eb39e16d0b75351e50c2bb5f698581ab7db0abdc"
+    },
+    {
+      "slot": 14,
+      "round": 2,
+      "repo": "pygraph",
+      "variant": "upstream",
+      "policy": "initial_only",
+      "prompt_sha256": "eeb266b0e2147a9a1cdbd0cd943c0a8f465032157e41764d5643909d6a0fe87b"
+    },
+    {
+      "slot": 15,
+      "round": 2,
+      "repo": "flask-smorest",
+      "variant": "isolated_bug",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "fbc5c4b9d93b204a2bb36face0b1371dc34072db20a70a99391bb769f4871923"
+    },
+    {
+      "slot": 16,
+      "round": 2,
+      "repo": "pygraph",
+      "variant": "isolated_bug",
+      "policy": "initial_only",
+      "prompt_sha256": "eeb266b0e2147a9a1cdbd0cd943c0a8f465032157e41764d5643909d6a0fe87b"
+    }
+  ],
+  "source_sha256": {
+    "realrepo_plan.py": "e8cfbc2bc00b0fc99a93db676a538eb230b22545f60f4bc5a3861eba0cae3c3b",
+    "REAL_REPOSITORIES.md": "1bbb162f054b7f81c4672bdc6e6a6d8a580f6c18f8997ffe59e6b396295ee776",
+    "test_references.py": "420de9c7b5fa6f00086f55730f6a3c0feda39b0cf50121deec17d9ca152ac0e3",
+    "flask-smorest/observed.json": "efc272305c89dba1dabac48bbde85258c9d596271bc3041c083e127cc9afc1de",
+    "flask-smorest/product_oracle.py": "36e01d5ccfc95c8c9660f2a13b74f1b69982f8f5a7b38a5545512a47ba868f45",
+    "flask-smorest/references.json": "f9db95fb69e59be1f18b1479b85791a90d55e78454d829f3439d735e0001dcdf",
+    "flask-smorest/requirements.txt": "f516ac5a640f6194f493902d1efc7a6fefde575bd1fab76132f0570834832bf1",
+    "flask-smorest/screen.py": "78ccedf50cbb1236bcfddedf868e2b16ade7c7032df06e42839119feb1fba9ad",
+    "pygraph/observed.json": "534a4191f49e284d4f1099eab943ca323a89517c833d94cdeedbb543306afcdc",
+    "pygraph/product_oracle.py": "28438136767fa520ccf52a061b132546ca2283529c38d252da18356374efd674",
+    "pygraph/references.json": "22b1a37a3c4bc9bcd1d11d791cf3eea3837ca67002f76ef019c13425c67d4d30",
+    "pygraph/requirements.txt": "403b22c0f0db4c9aaf7976f7cd9691e68c9e9a9c84eb8d8161b314a7667c229b",
+    "pygraph/screen.py": "66dc29b68702ba8d43305298c71bda67b44ecffd4240c846a6f8facdfbea8c89"
+  },
+  "starter_sha256": {
+    "flask-smorest": {
+      "upstream": "5ad23eb787795339924bf268e053b2db91312507e9ee6cda0cc268bfc570502e",
+      "isolated_bug": "fbebd31aef623e3048311c7886e58b2e3f1ecbae89e6ade24e6179f69027ed15"
+    },
+    "pygraph": {
+      "upstream": "ba99a7ce91b0991630116a0e00739890b4e52114d11a72a5082f3816ec70425c",
+      "isolated_bug": "199a5578e0ba8cf21fe975d59651b38a073a411847d73b073f7176a68c378066"
+    }
+  }
+}

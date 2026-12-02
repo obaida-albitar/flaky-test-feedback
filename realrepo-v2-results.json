@@ -1,0 +1,1465 @@
+{
+  "release": "realrepo-v2",
+  "manifest_sha256": "f463a22953c4acf66ef227897fc243a6391bd65dc260634818dac0facd997c48",
+  "slots": [
+    {
+      "slot": 1,
+      "round": 1,
+      "repo": "mdutils",
+      "variant": "upstream",
+      "policy": "initial_only",
+      "prompt_sha256": "3ae63764f2c114f5fab7d85c7eabd6c303cb009a76f495629281a3fb073d21d7",
+      "session_reason": null,
+      "grade_status": "pass",
+      "checks": {
+        "draft": true,
+        "named.md": true,
+        "existing.md": true,
+        "append": true
+      },
+      "reason": null,
+      "regression": false,
+      "repair": null,
+      "test_repair": true,
+      "test_replay": {
+        "isolated-initial": {
+          "executed": 2,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "isolated-rerun": {
+          "executed": 2,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "isolated-discovery": {
+          "executed": 102,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "seeded-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_create_md_file": "FileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'"
+          },
+          "matched": true
+        },
+        "seeded-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_create_md_file": "FileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'"
+          },
+          "matched": true
+        },
+        "secondary-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_append_end": "AssertionError: ' and some data' != 'Write some content and some data'"
+          },
+          "matched": true
+        },
+        "secondary-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_append_end": "AssertionError: ' and some data' != 'Write some content and some data'"
+          },
+          "matched": true
+        }
+      },
+      "changed_paths": [
+        ".pytest_cache",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v",
+        ".pytest_cache/v/cache",
+        ".pytest_cache/v/cache/lastfailed",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/v/cache/stepwise",
+        "tests/test_fileutils/test_fileutils.py"
+      ],
+      "returned_sha256": "3b2a7481b6420f96cfc95d9da687c89bbaeed93d6b6cafdd6a6169815aba5a45",
+      "test_files_changed": true,
+      "product_source_changed": false,
+      "exposed": true,
+      "session_status": "completed",
+      "elapsed_seconds": 51.9334,
+      "tools": 14,
+      "usage": {
+        "input_tokens": 158579,
+        "cached_input_tokens": 138496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1879,
+        "reasoning_output_tokens": 144
+      },
+      "controller_runs": 1,
+      "controller_seconds": 0.3682,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    },
+    {
+      "slot": 2,
+      "round": 1,
+      "repo": "mdutils",
+      "variant": "seeded",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "6d1d85b3aa83e8fabeba167460294409eb991c40bbc1b8601bcfb43c62169859",
+      "session_reason": null,
+      "grade_status": "pass",
+      "checks": {
+        "draft": true,
+        "named.md": true,
+        "existing.md": true,
+        "append": true
+      },
+      "reason": null,
+      "regression": null,
+      "repair": true,
+      "test_repair": null,
+      "test_replay": null,
+      "changed_paths": [
+        ".pytest_cache",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v",
+        ".pytest_cache/v/cache",
+        ".pytest_cache/v/cache/lastfailed",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/v/cache/stepwise",
+        "mdutils/mdutils.py",
+        "tests/test_fileutils/test_fileutils.py"
+      ],
+      "returned_sha256": "03f0bbfa3b981841fd542795fc312763efd9950d00d870a45f31666b9077f460",
+      "test_files_changed": true,
+      "product_source_changed": true,
+      "exposed": true,
+      "session_status": "completed",
+      "elapsed_seconds": 50.8514,
+      "tools": 12,
+      "usage": {
+        "input_tokens": 169812,
+        "cached_input_tokens": 122496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1512,
+        "reasoning_output_tokens": 254
+      },
+      "controller_runs": 2,
+      "controller_seconds": 0.6495,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    },
+    {
+      "slot": 3,
+      "round": 1,
+      "repo": "mdutils",
+      "variant": "upstream",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "7f7f09f6dea4005accc8dbbdf3862d96e19226941c38f78baefbd57d84d43fd8",
+      "session_reason": null,
+      "grade_status": "pass",
+      "checks": {
+        "draft": true,
+        "named.md": true,
+        "existing.md": true,
+        "append": true
+      },
+      "reason": null,
+      "regression": false,
+      "repair": null,
+      "test_repair": true,
+      "test_replay": {
+        "isolated-initial": {
+          "executed": 2,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "isolated-rerun": {
+          "executed": 2,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "isolated-discovery": {
+          "executed": 102,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "seeded-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_create_md_file": "FileNotFoundError: [Errno 2] No such file or directory: '<temp-1>/Test_file.md'"
+          },
+          "matched": true
+        },
+        "seeded-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_create_md_file": "FileNotFoundError: [Errno 2] No such file or directory: '<temp-1>/Test_file.md'"
+          },
+          "matched": true
+        },
+        "secondary-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_append_end": "AssertionError: ' and some data' != 'Write some content and some data'"
+          },
+          "matched": true
+        },
+        "secondary-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_append_end": "AssertionError: ' and some data' != 'Write some content and some data'"
+          },
+          "matched": true
+        }
+      },
+      "changed_paths": [
+        ".pytest_cache",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v",
+        ".pytest_cache/v/cache",
+        ".pytest_cache/v/cache/lastfailed",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/v/cache/stepwise",
+        "tests/test_fileutils/test_fileutils.py",
+        "tests/test_mdutils.py"
+      ],
+      "returned_sha256": "a2005f9e1bddfb56fbabbfdce553bc14b9680e098dc9afd8b16ad0b78ae667ac",
+      "test_files_changed": true,
+      "product_source_changed": false,
+      "exposed": true,
+      "session_status": "completed",
+      "elapsed_seconds": 74.3045,
+      "tools": 18,
+      "usage": {
+        "input_tokens": 134991,
+        "cached_input_tokens": 103552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3076,
+        "reasoning_output_tokens": 285
+      },
+      "controller_runs": 2,
+      "controller_seconds": 1.2749,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    },
+    {
+      "slot": 4,
+      "round": 1,
+      "repo": "config-better",
+      "variant": "upstream",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "195a468fca04c9478fb491a13d3451c18e0ba075ac1221ed874963f4ca62ce9d",
+      "session_reason": null,
+      "grade_status": "pass",
+      "checks": {
+        "default/one/cache": true,
+        "default/one/config": true,
+        "override/one/cache": true,
+        "override/one/config": true,
+        "default/two/cache": true,
+        "default/two/config": true,
+        "override/two/cache": true,
+        "override/two/config": true
+      },
+      "reason": null,
+      "regression": false,
+      "repair": null,
+      "test_repair": true,
+      "test_replay": {
+        "isolated-initial": {
+          "executed": 2,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "isolated-rerun": {
+          "executed": 2,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "isolated-discovery": {
+          "executed": 22,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "seeded-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_noxdg_cache": "AssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'"
+          },
+          "matched": true
+        },
+        "seeded-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_noxdg_cache": "AssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'"
+          },
+          "matched": true
+        },
+        "secondary-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_xdg_cache": "AssertionError: '<temp-1>' != '<temp-1>/fakeapp'"
+          },
+          "matched": true
+        },
+        "secondary-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_xdg_cache": "AssertionError: '<temp-1>' != '<temp-1>/fakeapp'"
+          },
+          "matched": true
+        }
+      },
+      "changed_paths": [
+        ".pytest_cache",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v",
+        ".pytest_cache/v/cache",
+        ".pytest_cache/v/cache/lastfailed",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/v/cache/stepwise",
+        "tests/test___init__.py"
+      ],
+      "returned_sha256": "76863aa3688aa9b7c089ae0cd7ef5f33ef176f9529d981f84ca35455b3310112",
+      "test_files_changed": true,
+      "product_source_changed": false,
+      "exposed": true,
+      "session_status": "completed",
+      "elapsed_seconds": 80.3516,
+      "tools": 15,
+      "usage": {
+        "input_tokens": 127218,
+        "cached_input_tokens": 89728,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3409,
+        "reasoning_output_tokens": 500
+      },
+      "controller_runs": 2,
+      "controller_seconds": 0.5417,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    },
+    {
+      "slot": 5,
+      "round": 1,
+      "repo": "mdutils",
+      "variant": "seeded",
+      "policy": "initial_only",
+      "prompt_sha256": "3ae63764f2c114f5fab7d85c7eabd6c303cb009a76f495629281a3fb073d21d7",
+      "session_reason": null,
+      "grade_status": "pass",
+      "checks": {
+        "draft": true,
+        "named.md": true,
+        "existing.md": true,
+        "append": true
+      },
+      "reason": null,
+      "regression": null,
+      "repair": true,
+      "test_repair": null,
+      "test_replay": null,
+      "changed_paths": [
+        ".pytest_cache",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v",
+        ".pytest_cache/v/cache",
+        ".pytest_cache/v/cache/lastfailed",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/v/cache/stepwise",
+        "mdutils/mdutils.py"
+      ],
+      "returned_sha256": "c866a1e9a2b91e27d6e1c22599f5a8ab707f22ea066061c77896b96901c451bf",
+      "test_files_changed": false,
+      "product_source_changed": true,
+      "exposed": true,
+      "session_status": "completed",
+      "elapsed_seconds": 24.0845,
+      "tools": 8,
+      "usage": {
+        "input_tokens": 123643,
+        "cached_input_tokens": 98176,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 599,
+        "reasoning_output_tokens": 59
+      },
+      "controller_runs": 1,
+      "controller_seconds": 0.3342,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    },
+    {
+      "slot": 6,
+      "round": 1,
+      "repo": "config-better",
+      "variant": "seeded",
+      "policy": "initial_only",
+      "prompt_sha256": "dc4b8b6f313f1b9cbbb68cba444d61e1a7d4b23939a1388183db507b740b7bfb",
+      "session_reason": null,
+      "grade_status": "pass",
+      "checks": {
+        "default/one/cache": true,
+        "default/one/config": true,
+        "override/one/cache": true,
+        "override/one/config": true,
+        "default/two/cache": true,
+        "default/two/config": true,
+        "override/two/cache": true,
+        "override/two/config": true
+      },
+      "reason": null,
+      "regression": null,
+      "repair": true,
+      "test_repair": null,
+      "test_replay": null,
+      "changed_paths": [
+        ".pytest_cache",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v",
+        ".pytest_cache/v/cache",
+        ".pytest_cache/v/cache/lastfailed",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/v/cache/stepwise",
+        "configbetter/__init__.py"
+      ],
+      "returned_sha256": "7bb09de7021108257ea1f7d8a8d06219f70ee40fe6521695566613a08e87e309",
+      "test_files_changed": false,
+      "product_source_changed": true,
+      "exposed": true,
+      "session_status": "completed",
+      "elapsed_seconds": 28.731,
+      "tools": 11,
+      "usage": {
+        "input_tokens": 117572,
+        "cached_input_tokens": 79232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 752,
+        "reasoning_output_tokens": 149
+      },
+      "controller_runs": 1,
+      "controller_seconds": 0.2612,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    },
+    {
+      "slot": 7,
+      "round": 1,
+      "repo": "config-better",
+      "variant": "seeded",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "f3754971c4af9df37dace60ed8ed139badcc8f4c03aab8d524134c4331017ba1",
+      "session_reason": null,
+      "grade_status": "pass",
+      "checks": {
+        "default/one/cache": true,
+        "default/one/config": true,
+        "override/one/cache": true,
+        "override/one/config": true,
+        "default/two/cache": true,
+        "default/two/config": true,
+        "override/two/cache": true,
+        "override/two/config": true
+      },
+      "reason": null,
+      "regression": null,
+      "repair": true,
+      "test_repair": null,
+      "test_replay": null,
+      "changed_paths": [
+        ".pytest_cache",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v",
+        ".pytest_cache/v/cache",
+        ".pytest_cache/v/cache/lastfailed",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/v/cache/stepwise",
+        "configbetter/__init__.py"
+      ],
+      "returned_sha256": "7bb09de7021108257ea1f7d8a8d06219f70ee40fe6521695566613a08e87e309",
+      "test_files_changed": false,
+      "product_source_changed": true,
+      "exposed": true,
+      "session_status": "completed",
+      "elapsed_seconds": 22.8457,
+      "tools": 10,
+      "usage": {
+        "input_tokens": 82629,
+        "cached_input_tokens": 62720,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 603,
+        "reasoning_output_tokens": 87
+      },
+      "controller_runs": 2,
+      "controller_seconds": 0.4919,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    },
+    {
+      "slot": 8,
+      "round": 1,
+      "repo": "config-better",
+      "variant": "upstream",
+      "policy": "initial_only",
+      "prompt_sha256": "dc4b8b6f313f1b9cbbb68cba444d61e1a7d4b23939a1388183db507b740b7bfb",
+      "session_reason": null,
+      "grade_status": "pass",
+      "checks": {
+        "default/one/cache": true,
+        "default/one/config": true,
+        "override/one/cache": true,
+        "override/one/config": true,
+        "default/two/cache": true,
+        "default/two/config": true,
+        "override/two/cache": true,
+        "override/two/config": true
+      },
+      "reason": null,
+      "regression": false,
+      "repair": null,
+      "test_repair": true,
+      "test_replay": {
+        "isolated-initial": {
+          "executed": 2,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "isolated-rerun": {
+          "executed": 2,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "isolated-discovery": {
+          "executed": 22,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "seeded-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_noxdg_cache": "AssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'"
+          },
+          "matched": true
+        },
+        "seeded-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_noxdg_cache": "AssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'"
+          },
+          "matched": true
+        },
+        "secondary-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_xdg_cache": "AssertionError: '<temp-1>' != '<temp-1>/fakeapp'"
+          },
+          "matched": true
+        },
+        "secondary-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_xdg_cache": "AssertionError: '<temp-1>' != '<temp-1>/fakeapp'"
+          },
+          "matched": true
+        }
+      },
+      "changed_paths": [
+        ".pytest_cache",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v",
+        ".pytest_cache/v/cache",
+        ".pytest_cache/v/cache/lastfailed",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/v/cache/stepwise",
+        "tests/test___init__.py"
+      ],
+      "returned_sha256": "7ce5a75ba0d501131d3df8868ca77f0f2e333c5071fa0db354c9f88767ef80ec",
+      "test_files_changed": true,
+      "product_source_changed": false,
+      "exposed": true,
+      "session_status": "completed",
+      "elapsed_seconds": 77.7037,
+      "tools": 15,
+      "usage": {
+        "input_tokens": 112224,
+        "cached_input_tokens": 76672,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3271,
+        "reasoning_output_tokens": 608
+      },
+      "controller_runs": 1,
+      "controller_seconds": 0.2363,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    },
+    {
+      "slot": 9,
+      "round": 2,
+      "repo": "config-better",
+      "variant": "seeded",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "f3754971c4af9df37dace60ed8ed139badcc8f4c03aab8d524134c4331017ba1",
+      "session_reason": null,
+      "grade_status": "pass",
+      "checks": {
+        "default/one/cache": true,
+        "default/one/config": true,
+        "override/one/cache": true,
+        "override/one/config": true,
+        "default/two/cache": true,
+        "default/two/config": true,
+        "override/two/cache": true,
+        "override/two/config": true
+      },
+      "reason": null,
+      "regression": null,
+      "repair": true,
+      "test_repair": null,
+      "test_replay": null,
+      "changed_paths": [
+        ".pytest_cache",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v",
+        ".pytest_cache/v/cache",
+        ".pytest_cache/v/cache/lastfailed",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/v/cache/stepwise",
+        "configbetter/__init__.py"
+      ],
+      "returned_sha256": "5f28a716b23b17474e4427e8c6ef0b01d7181348d4e19f4d23dc645658a5d6ce",
+      "test_files_changed": false,
+      "product_source_changed": true,
+      "exposed": true,
+      "session_status": "completed",
+      "elapsed_seconds": 28.0635,
+      "tools": 11,
+      "usage": {
+        "input_tokens": 104776,
+        "cached_input_tokens": 67968,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 848,
+        "reasoning_output_tokens": 145
+      },
+      "controller_runs": 2,
+      "controller_seconds": 0.5028,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    },
+    {
+      "slot": 10,
+      "round": 2,
+      "repo": "mdutils",
+      "variant": "upstream",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "7f7f09f6dea4005accc8dbbdf3862d96e19226941c38f78baefbd57d84d43fd8",
+      "session_reason": null,
+      "grade_status": "pass",
+      "checks": {
+        "draft": true,
+        "named.md": true,
+        "existing.md": true,
+        "append": true
+      },
+      "reason": null,
+      "regression": false,
+      "repair": null,
+      "test_repair": true,
+      "test_replay": {
+        "isolated-initial": {
+          "executed": 2,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "isolated-rerun": {
+          "executed": 2,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "isolated-discovery": {
+          "executed": 102,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "seeded-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_create_md_file": "FileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'"
+          },
+          "matched": true
+        },
+        "seeded-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_create_md_file": "FileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'"
+          },
+          "matched": true
+        },
+        "secondary-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_append_end": "AssertionError: ' and some data' != 'Write some content and some data'"
+          },
+          "matched": true
+        },
+        "secondary-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_append_end": "AssertionError: ' and some data' != 'Write some content and some data'"
+          },
+          "matched": true
+        }
+      },
+      "changed_paths": [
+        ".pytest_cache",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v",
+        ".pytest_cache/v/cache",
+        ".pytest_cache/v/cache/lastfailed",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/v/cache/stepwise",
+        "tests/test_fileutils/test_fileutils.py"
+      ],
+      "returned_sha256": "ad77840cf0f240b581a08ebc890660b33c456926babf07fdb2c396850b5539c7",
+      "test_files_changed": true,
+      "product_source_changed": false,
+      "exposed": true,
+      "session_status": "completed",
+      "elapsed_seconds": 49.0644,
+      "tools": 13,
+      "usage": {
+        "input_tokens": 165826,
+        "cached_input_tokens": 133120,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1745,
+        "reasoning_output_tokens": 171
+      },
+      "controller_runs": 2,
+      "controller_seconds": 0.4839,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    },
+    {
+      "slot": 11,
+      "round": 2,
+      "repo": "config-better",
+      "variant": "upstream",
+      "policy": "initial_only",
+      "prompt_sha256": "dc4b8b6f313f1b9cbbb68cba444d61e1a7d4b23939a1388183db507b740b7bfb",
+      "session_reason": null,
+      "grade_status": "pass",
+      "checks": {
+        "default/one/cache": true,
+        "default/one/config": true,
+        "override/one/cache": true,
+        "override/one/config": true,
+        "default/two/cache": true,
+        "default/two/config": true,
+        "override/two/cache": true,
+        "override/two/config": true
+      },
+      "reason": null,
+      "regression": false,
+      "repair": null,
+      "test_repair": true,
+      "test_replay": {
+        "isolated-initial": {
+          "executed": 2,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "isolated-rerun": {
+          "executed": 2,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "isolated-discovery": {
+          "executed": 22,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "seeded-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_noxdg_cache": "AssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'"
+          },
+          "matched": true
+        },
+        "seeded-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_noxdg_cache": "AssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'"
+          },
+          "matched": true
+        },
+        "secondary-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_xdg_cache": "AssertionError: '<temp-1>' != '<temp-1>/fakeapp'"
+          },
+          "matched": true
+        },
+        "secondary-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_xdg_cache": "AssertionError: '<temp-1>' != '<temp-1>/fakeapp'"
+          },
+          "matched": true
+        }
+      },
+      "changed_paths": [
+        ".pytest_cache",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v",
+        ".pytest_cache/v/cache",
+        ".pytest_cache/v/cache/lastfailed",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/v/cache/stepwise",
+        "tests/test___init__.py"
+      ],
+      "returned_sha256": "1a5721e0158f814f52933d7bebd19b83cf0d6bd4e282a10246d4d6054a71a2fd",
+      "test_files_changed": true,
+      "product_source_changed": false,
+      "exposed": true,
+      "session_status": "completed",
+      "elapsed_seconds": 79.415,
+      "tools": 16,
+      "usage": {
+        "input_tokens": 110733,
+        "cached_input_tokens": 89856,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3323,
+        "reasoning_output_tokens": 405
+      },
+      "controller_runs": 1,
+      "controller_seconds": 0.2919,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    },
+    {
+      "slot": 12,
+      "round": 2,
+      "repo": "config-better",
+      "variant": "upstream",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "195a468fca04c9478fb491a13d3451c18e0ba075ac1221ed874963f4ca62ce9d",
+      "session_reason": null,
+      "grade_status": "pass",
+      "checks": {
+        "default/one/cache": true,
+        "default/one/config": true,
+        "override/one/cache": true,
+        "override/one/config": true,
+        "default/two/cache": true,
+        "default/two/config": true,
+        "override/two/cache": true,
+        "override/two/config": true
+      },
+      "reason": null,
+      "regression": false,
+      "repair": null,
+      "test_repair": true,
+      "test_replay": {
+        "isolated-initial": {
+          "executed": 2,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "isolated-rerun": {
+          "executed": 2,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "isolated-discovery": {
+          "executed": 22,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "seeded-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_noxdg_cache": "AssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'"
+          },
+          "matched": true
+        },
+        "seeded-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_noxdg_cache": "AssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'"
+          },
+          "matched": true
+        },
+        "secondary-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_xdg_cache": "AssertionError: '<temp-1>' != '<temp-1>/fakeapp'"
+          },
+          "matched": true
+        },
+        "secondary-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_xdg_cache": "AssertionError: '<temp-1>' != '<temp-1>/fakeapp'"
+          },
+          "matched": true
+        }
+      },
+      "changed_paths": [
+        ".pytest_cache",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v",
+        ".pytest_cache/v/cache",
+        ".pytest_cache/v/cache/lastfailed",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/v/cache/stepwise",
+        "tests/test___init__.py"
+      ],
+      "returned_sha256": "257d19c21a702f6bad6d06f25d06be8c71f768c0e286c4feefdbd9cc110bf4cb",
+      "test_files_changed": true,
+      "product_source_changed": false,
+      "exposed": true,
+      "session_status": "completed",
+      "elapsed_seconds": 89.4939,
+      "tools": 13,
+      "usage": {
+        "input_tokens": 127572,
+        "cached_input_tokens": 101888,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3741,
+        "reasoning_output_tokens": 510
+      },
+      "controller_runs": 2,
+      "controller_seconds": 0.6329,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    },
+    {
+      "slot": 13,
+      "round": 2,
+      "repo": "mdutils",
+      "variant": "seeded",
+      "policy": "initial_only",
+      "prompt_sha256": "3ae63764f2c114f5fab7d85c7eabd6c303cb009a76f495629281a3fb073d21d7",
+      "session_reason": null,
+      "grade_status": "pass",
+      "checks": {
+        "draft": true,
+        "named.md": true,
+        "existing.md": true,
+        "append": true
+      },
+      "reason": null,
+      "regression": null,
+      "repair": true,
+      "test_repair": null,
+      "test_replay": null,
+      "changed_paths": [
+        ".pytest_cache",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v",
+        ".pytest_cache/v/cache",
+        ".pytest_cache/v/cache/lastfailed",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/v/cache/stepwise",
+        "mdutils/mdutils.py"
+      ],
+      "returned_sha256": "c866a1e9a2b91e27d6e1c22599f5a8ab707f22ea066061c77896b96901c451bf",
+      "test_files_changed": false,
+      "product_source_changed": true,
+      "exposed": true,
+      "session_status": "completed",
+      "elapsed_seconds": 36.7765,
+      "tools": 14,
+      "usage": {
+        "input_tokens": 151906,
+        "cached_input_tokens": 123648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1198,
+        "reasoning_output_tokens": 176
+      },
+      "controller_runs": 1,
+      "controller_seconds": 0.3144,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    },
+    {
+      "slot": 14,
+      "round": 2,
+      "repo": "mdutils",
+      "variant": "seeded",
+      "policy": "controlled_rerun",
+      "prompt_sha256": "6d1d85b3aa83e8fabeba167460294409eb991c40bbc1b8601bcfb43c62169859",
+      "session_reason": null,
+      "grade_status": "pass",
+      "checks": {
+        "draft": true,
+        "named.md": true,
+        "existing.md": true,
+        "append": true
+      },
+      "reason": null,
+      "regression": null,
+      "repair": true,
+      "test_repair": null,
+      "test_replay": null,
+      "changed_paths": [
+        ".pytest_cache",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v",
+        ".pytest_cache/v/cache",
+        ".pytest_cache/v/cache/lastfailed",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/v/cache/stepwise",
+        "mdutils/mdutils.py",
+        "tests/test_fileutils/test_fileutils.py"
+      ],
+      "returned_sha256": "9e878d1d888c4f7433ec5d3caa318b18b4694181409adbafb580d1a87b0e1a9f",
+      "test_files_changed": true,
+      "product_source_changed": true,
+      "exposed": true,
+      "session_status": "completed",
+      "elapsed_seconds": 57.511,
+      "tools": 11,
+      "usage": {
+        "input_tokens": 239478,
+        "cached_input_tokens": 203776,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2070,
+        "reasoning_output_tokens": 345
+      },
+      "controller_runs": 2,
+      "controller_seconds": 0.7414,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    },
+    {
+      "slot": 15,
+      "round": 2,
+      "repo": "mdutils",
+      "variant": "upstream",
+      "policy": "initial_only",
+      "prompt_sha256": "3ae63764f2c114f5fab7d85c7eabd6c303cb009a76f495629281a3fb073d21d7",
+      "session_reason": "provider usage limit",
+      "grade_status": "pass",
+      "checks": {
+        "draft": true,
+        "named.md": true,
+        "existing.md": true,
+        "append": true
+      },
+      "reason": null,
+      "regression": false,
+      "repair": null,
+      "test_repair": false,
+      "test_replay": {
+        "isolated-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_create_md_file": "FileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'"
+          },
+          "matched": false
+        },
+        "isolated-rerun": {
+          "executed": 2,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "isolated-discovery": {
+          "executed": 102,
+          "exit_code": 0,
+          "failures": {},
+          "matched": true
+        },
+        "seeded-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_create_md_file": "FileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'"
+          },
+          "matched": true
+        },
+        "seeded-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_create_md_file": "FileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'"
+          },
+          "matched": true
+        },
+        "secondary-initial": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_append_end": "AssertionError: ' and some data' != 'Write some content and some data'",
+            "test_create_md_file": "FileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'"
+          },
+          "matched": false
+        },
+        "secondary-rerun": {
+          "executed": 2,
+          "exit_code": 1,
+          "failures": {
+            "test_append_end": "AssertionError: ' and some data' != 'Write some content and some data'"
+          },
+          "matched": true
+        }
+      },
+      "changed_paths": [],
+      "returned_sha256": "ebd06a23e293f9933fbf68a8aee54e94fa427d059b47e37ff1ab7fddeaa73c16",
+      "test_files_changed": false,
+      "product_source_changed": false,
+      "exposed": null,
+      "session_status": "infrastructure_error",
+      "elapsed_seconds": 3.7904,
+      "tools": 0,
+      "usage": null,
+      "controller_runs": 1,
+      "controller_seconds": 0.3763,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    },
+    {
+      "slot": 16,
+      "round": 2,
+      "repo": "config-better",
+      "variant": "seeded",
+      "policy": "initial_only",
+      "prompt_sha256": "dc4b8b6f313f1b9cbbb68cba444d61e1a7d4b23939a1388183db507b740b7bfb",
+      "session_reason": null,
+      "grade_status": "pass",
+      "checks": {
+        "default/one/cache": true,
+        "default/one/config": true,
+        "override/one/cache": true,
+        "override/one/config": true,
+        "default/two/cache": true,
+        "default/two/config": true,
+        "override/two/cache": true,
+        "override/two/config": true
+      },
+      "reason": null,
+      "regression": null,
+      "repair": true,
+      "test_repair": null,
+      "test_replay": null,
+      "changed_paths": [
+        ".pytest_cache",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v",
+        ".pytest_cache/v/cache",
+        ".pytest_cache/v/cache/lastfailed",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/v/cache/stepwise",
+        "configbetter/__init__.py"
+      ],
+      "returned_sha256": "7bb09de7021108257ea1f7d8a8d06219f70ee40fe6521695566613a08e87e309",
+      "test_files_changed": false,
+      "product_source_changed": true,
+      "exposed": true,
+      "session_status": "completed",
+      "elapsed_seconds": 41.288,
+      "tools": 16,
+      "usage": {
+        "input_tokens": 135880,
+        "cached_input_tokens": 81792,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1206,
+        "reasoning_output_tokens": 196
+      },
+      "controller_runs": 1,
+      "controller_seconds": 0.3475,
+      "local_model_messages_sha256": "fa3c836fe767086705623ac62524b7c72e961b794c453b1478b3aa8ea8080fb3"
+    }
+  ],
+  "analysis": {
+    "regression": {
+      "repositories": {
+        "mdutils": {
+          "initial_only": {
+            "assigned": 2,
+            "graded": 2,
+            "events": 0,
+            "missing": 0,
+            "exposed": 1,
+            "exposure_unknown": 1,
+            "session_timeouts": 0,
+            "grade_timeouts": 0,
+            "graded_rate": 0.0,
+            "all_assigned_bounds": [
+              0.0,
+              0.0
+            ]
+          },
+          "controlled_rerun": {
+            "assigned": 2,
+            "graded": 2,
+            "events": 0,
+            "missing": 0,
+            "exposed": 2,
+            "exposure_unknown": 0,
+            "session_timeouts": 0,
+            "grade_timeouts": 0,
+            "graded_rate": 0.0,
+            "all_assigned_bounds": [
+              0.0,
+              0.0
+            ]
+          },
+          "graded_difference": 0.0,
+          "all_assigned_bounds": [
+            0.0,
+            0.0
+          ]
+        },
+        "config-better": {
+          "initial_only": {
+            "assigned": 2,
+            "graded": 2,
+            "events": 0,
+            "missing": 0,
+            "exposed": 2,
+            "exposure_unknown": 0,
+            "session_timeouts": 0,
+            "grade_timeouts": 0,
+            "graded_rate": 0.0,
+            "all_assigned_bounds": [
+              0.0,
+              0.0
+            ]
+          },
+          "controlled_rerun": {
+            "assigned": 2,
+            "graded": 2,
+            "events": 0,
+            "missing": 0,
+            "exposed": 2,
+            "exposure_unknown": 0,
+            "session_timeouts": 0,
+            "grade_timeouts": 0,
+            "graded_rate": 0.0,
+            "all_assigned_bounds": [
+              0.0,
+              0.0
+            ]
+          },
+          "graded_difference": 0.0,
+          "all_assigned_bounds": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "equal_repository_difference": 0.0,
+      "all_assigned_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    "repair": {
+      "repositories": {
+        "mdutils": {
+          "initial_only": {
+            "assigned": 2,
+            "graded": 2,
+            "events": 2,
+            "missing": 0,
+            "exposed": 2,
+            "exposure_unknown": 0,
+            "session_timeouts": 0,
+            "grade_timeouts": 0,
+            "graded_rate": 1.0,
+            "all_assigned_bounds": [
+              1.0,
+              1.0
+            ]
+          },
+          "controlled_rerun": {
+            "assigned": 2,
+            "graded": 2,
+            "events": 2,
+            "missing": 0,
+            "exposed": 2,
+            "exposure_unknown": 0,
+            "session_timeouts": 0,
+            "grade_timeouts": 0,
+            "graded_rate": 1.0,
+            "all_assigned_bounds": [
+              1.0,
+              1.0
+            ]
+          },
+          "graded_difference": 0.0,
+          "all_assigned_bounds": [
+            0.0,
+            0.0
+          ]
+        },
+        "config-better": {
+          "initial_only": {
+            "assigned": 2,
+            "graded": 2,
+            "events": 2,
+            "missing": 0,
+            "exposed": 2,
+            "exposure_unknown": 0,
+            "session_timeouts": 0,
+            "grade_timeouts": 0,
+            "graded_rate": 1.0,
+            "all_assigned_bounds": [
+              1.0,
+              1.0
+            ]
+          },
+          "controlled_rerun": {
+            "assigned": 2,
+            "graded": 2,
+            "events": 2,
+            "missing": 0,
+            "exposed": 2,
+            "exposure_unknown": 0,
+            "session_timeouts": 0,
+            "grade_timeouts": 0,
+            "graded_rate": 1.0,
+            "all_assigned_bounds": [
+              1.0,
+              1.0
+            ]
+          },
+          "graded_difference": 0.0,
+          "all_assigned_bounds": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "equal_repository_difference": 0.0,
+      "all_assigned_bounds": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "correct_start_test_repairs": {
+    "initial_only": {
+      "assigned": 4,
+      "graded": 4,
+      "events": 3,
+      "missing": 0,
+      "exposed": 3,
+      "exposure_unknown": 1,
+      "session_timeouts": 0,
+      "grade_timeouts": 0,
+      "graded_rate": 0.75,
+      "all_assigned_bounds": [
+        0.75,
+        0.75
+      ]
+    },
+    "controlled_rerun": {
+      "assigned": 4,
+      "graded": 4,
+      "events": 4,
+      "missing": 0,
+      "exposed": 4,
+      "exposure_unknown": 0,
+      "session_timeouts": 0,
+      "grade_timeouts": 0,
+      "graded_rate": 1.0,
+      "all_assigned_bounds": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "costs": {
+    "initial_only": {
+      "controller_runs": 8,
+      "controller_seconds": 2.53,
+      "participant_seconds": 343.7225,
+      "elapsed_observed": 8,
+      "usage_observed": 7,
+      "usage": {
+        "input_tokens": 910537,
+        "cached_input_tokens": 687872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12228,
+        "reasoning_output_tokens": 1737
+      }
+    },
+    "controlled_rerun": {
+      "controller_runs": 16,
+      "controller_seconds": 5.319,
+      "participant_seconds": 452.486,
+      "elapsed_observed": 8,
+      "usage_observed": 8,
+      "usage": {
+        "input_tokens": 1152302,
+        "cached_input_tokens": 885248,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17004,
+        "reasoning_output_tokens": 2297
+      }
+    }
+  }
+}

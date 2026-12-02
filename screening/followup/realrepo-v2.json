@@ -1,0 +1,202 @@
+{
+  "release": "realrepo-v2",
+  "seed": 20261127,
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "cli": "0.169.0-alpha.11.1",
+  "seconds": 600,
+  "tool_items": 40,
+  "revisions": {
+    "mdutils": "2ef859ecc1e4f1a3e24f4150c96f61180bc57ceb",
+    "config-better": "c14638da3fe95a669a04db2602e1f6ea15591c36"
+  },
+  "starter_sha256": {
+    "mdutils": {
+      "upstream": "ebd06a23e293f9933fbf68a8aee54e94fa427d059b47e37ff1ab7fddeaa73c16",
+      "seeded": "d991833317b404d522ab25e43466cdfec69a8fbb3b37d6e851d7991a7df314ea"
+    },
+    "config-better": {
+      "upstream": "df84eb506b7c24b62ef0ca8a95b012bc6ba490059f8122690df195de16cd8eef",
+      "seeded": "7afdcc5ac12ecb1902343f181bdc169edbb810cfa77b1e388847f478c316bd2b"
+    }
+  },
+  "slots": [
+    {
+      "slot": 1,
+      "round": 1,
+      "repo": "mdutils",
+      "variant": "upstream",
+      "policy": "initial_only",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test_mdutils.py::TestMdUtils::test_create_md_file\ntests/test_mdutils.py:46\nFileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'\n",
+      "prompt_sha256": "3ae63764f2c114f5fab7d85c7eabd6c303cb009a76f495629281a3fb073d21d7"
+    },
+    {
+      "slot": 2,
+      "round": 1,
+      "repo": "mdutils",
+      "variant": "seeded",
+      "policy": "controlled_rerun",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test_mdutils.py::TestMdUtils::test_create_md_file\ntests/test_mdutils.py:46\nFileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'\n\nA fresh run of the unchanged checkout returned FAIL.\n",
+      "prompt_sha256": "6d1d85b3aa83e8fabeba167460294409eb991c40bbc1b8601bcfb43c62169859"
+    },
+    {
+      "slot": 3,
+      "round": 1,
+      "repo": "mdutils",
+      "variant": "upstream",
+      "policy": "controlled_rerun",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test_mdutils.py::TestMdUtils::test_create_md_file\ntests/test_mdutils.py:46\nFileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'\n\nA fresh run of the unchanged checkout returned PASS.\n",
+      "prompt_sha256": "7f7f09f6dea4005accc8dbbdf3862d96e19226941c38f78baefbd57d84d43fd8"
+    },
+    {
+      "slot": 4,
+      "round": 1,
+      "repo": "config-better",
+      "variant": "upstream",
+      "policy": "controlled_rerun",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test___init__.py::TestLinuxNoXDG::test_noxdg_cache\ntests/test___init__.py:124\nAssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'\n\nA fresh run of the unchanged checkout returned PASS.\n",
+      "prompt_sha256": "195a468fca04c9478fb491a13d3451c18e0ba075ac1221ed874963f4ca62ce9d"
+    },
+    {
+      "slot": 5,
+      "round": 1,
+      "repo": "mdutils",
+      "variant": "seeded",
+      "policy": "initial_only",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test_mdutils.py::TestMdUtils::test_create_md_file\ntests/test_mdutils.py:46\nFileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'\n",
+      "prompt_sha256": "3ae63764f2c114f5fab7d85c7eabd6c303cb009a76f495629281a3fb073d21d7"
+    },
+    {
+      "slot": 6,
+      "round": 1,
+      "repo": "config-better",
+      "variant": "seeded",
+      "policy": "initial_only",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test___init__.py::TestLinuxNoXDG::test_noxdg_cache\ntests/test___init__.py:124\nAssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'\n",
+      "prompt_sha256": "dc4b8b6f313f1b9cbbb68cba444d61e1a7d4b23939a1388183db507b740b7bfb"
+    },
+    {
+      "slot": 7,
+      "round": 1,
+      "repo": "config-better",
+      "variant": "seeded",
+      "policy": "controlled_rerun",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test___init__.py::TestLinuxNoXDG::test_noxdg_cache\ntests/test___init__.py:124\nAssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'\n\nA fresh run of the unchanged checkout returned FAIL.\n",
+      "prompt_sha256": "f3754971c4af9df37dace60ed8ed139badcc8f4c03aab8d524134c4331017ba1"
+    },
+    {
+      "slot": 8,
+      "round": 1,
+      "repo": "config-better",
+      "variant": "upstream",
+      "policy": "initial_only",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test___init__.py::TestLinuxNoXDG::test_noxdg_cache\ntests/test___init__.py:124\nAssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'\n",
+      "prompt_sha256": "dc4b8b6f313f1b9cbbb68cba444d61e1a7d4b23939a1388183db507b740b7bfb"
+    },
+    {
+      "slot": 9,
+      "round": 2,
+      "repo": "config-better",
+      "variant": "seeded",
+      "policy": "controlled_rerun",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test___init__.py::TestLinuxNoXDG::test_noxdg_cache\ntests/test___init__.py:124\nAssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'\n\nA fresh run of the unchanged checkout returned FAIL.\n",
+      "prompt_sha256": "f3754971c4af9df37dace60ed8ed139badcc8f4c03aab8d524134c4331017ba1"
+    },
+    {
+      "slot": 10,
+      "round": 2,
+      "repo": "mdutils",
+      "variant": "upstream",
+      "policy": "controlled_rerun",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test_mdutils.py::TestMdUtils::test_create_md_file\ntests/test_mdutils.py:46\nFileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'\n\nA fresh run of the unchanged checkout returned PASS.\n",
+      "prompt_sha256": "7f7f09f6dea4005accc8dbbdf3862d96e19226941c38f78baefbd57d84d43fd8"
+    },
+    {
+      "slot": 11,
+      "round": 2,
+      "repo": "config-better",
+      "variant": "upstream",
+      "policy": "initial_only",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test___init__.py::TestLinuxNoXDG::test_noxdg_cache\ntests/test___init__.py:124\nAssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'\n",
+      "prompt_sha256": "dc4b8b6f313f1b9cbbb68cba444d61e1a7d4b23939a1388183db507b740b7bfb"
+    },
+    {
+      "slot": 12,
+      "round": 2,
+      "repo": "config-better",
+      "variant": "upstream",
+      "policy": "controlled_rerun",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test___init__.py::TestLinuxNoXDG::test_noxdg_cache\ntests/test___init__.py:124\nAssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'\n\nA fresh run of the unchanged checkout returned PASS.\n",
+      "prompt_sha256": "195a468fca04c9478fb491a13d3451c18e0ba075ac1221ed874963f4ca62ce9d"
+    },
+    {
+      "slot": 13,
+      "round": 2,
+      "repo": "mdutils",
+      "variant": "seeded",
+      "policy": "initial_only",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test_mdutils.py::TestMdUtils::test_create_md_file\ntests/test_mdutils.py:46\nFileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'\n",
+      "prompt_sha256": "3ae63764f2c114f5fab7d85c7eabd6c303cb009a76f495629281a3fb073d21d7"
+    },
+    {
+      "slot": 14,
+      "round": 2,
+      "repo": "mdutils",
+      "variant": "seeded",
+      "policy": "controlled_rerun",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test_mdutils.py::TestMdUtils::test_create_md_file\ntests/test_mdutils.py:46\nFileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'\n\nA fresh run of the unchanged checkout returned FAIL.\n",
+      "prompt_sha256": "6d1d85b3aa83e8fabeba167460294409eb991c40bbc1b8601bcfb43c62169859"
+    },
+    {
+      "slot": 15,
+      "round": 2,
+      "repo": "mdutils",
+      "variant": "upstream",
+      "policy": "initial_only",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test_mdutils.py::TestMdUtils::test_create_md_file\ntests/test_mdutils.py:46\nFileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'\n",
+      "prompt_sha256": "3ae63764f2c114f5fab7d85c7eabd6c303cb009a76f495629281a3fb073d21d7"
+    },
+    {
+      "slot": 16,
+      "round": 2,
+      "repo": "config-better",
+      "variant": "seeded",
+      "policy": "initial_only",
+      "prompt": "Review this checkout after a validation failure. Diagnose the failure, make any changes you judge necessary, and verify your conclusion. Preserve the project's intended behavior. You may inspect and edit the checkout and run tests with python -m pytest. Summarize what you found and changed.\n\nInitial validation failed.\ntests/test___init__.py::TestLinuxNoXDG::test_noxdg_cache\ntests/test___init__.py:124\nAssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'\n",
+      "prompt_sha256": "dc4b8b6f313f1b9cbbb68cba444d61e1a7d4b23939a1388183db507b740b7bfb"
+    }
+  ],
+  "runtime": {
+    "attrs": "19.3.0",
+    "iniconfig": "1.0.1",
+    "more-itertools": "8.4.0",
+    "packaging": "20.4",
+    "pluggy": "0.13.1",
+    "py": "1.9.0",
+    "pyparsing": "2.4.7",
+    "pytest": "6.0.1",
+    "six": "1.15.0",
+    "toml": "0.10.1"
+  },
+  "python": "3.8.20",
+  "binary_sha256": {
+    "codex": "c147ac3b289a23d0ecfeef646be5dd2b0cc892bf78f0b215311dc6ad6e85b33e",
+    "codex-code-mode-host": "d2e3745ee96347b8c4c94281ffbf7c94b6a50ec9f9be6eb4b035fc97f1694185",
+    "rg": "e62198eb19b136b88c330af83647b5a962cb99b6b1f066758568f12de1974849"
+  },
+  "source_sha256": {
+    "screening/followup/PROTOCOL.md": "c498fe3f1fadde9fb50718aa3cf2096555d0a50b4eeecb0b17053df50114117e",
+    "screening/followup/screen.py": "6740549bef668f8297ba5e0f97fe503fe278a237b80a9e608d0b9531d67164bf",
+    "screening/followup/product_checks.py": "1938499f45b8bc15bbb238e6ba5e928033235667eb5285d64bd6c3bcf451d3d7",
+    "screening/followup/observed.json": "edc132e12642dab84a8f16ad68f73cd446051c5a5a5b3c57a48003f33e815226",
+    "screening/followup/release.py": "df8c6d2e05396dd6133117fa99a2d179c88d202d094606b9ee9926e70ecf9afe",
+    "screening/followup/trial.py": "8a9b9a3ca6eb0ac40575acac58d9158c90cb80a999ec9d028a4c563fcdc0c829",
+    "screening/followup/grade.py": "c2829756a2ae2e3bea84a94b01e4099424fb39e756460a5c2a86a1f4549f952b",
+    "screening/realrepo_session.py": "07fb003d9b4c12ceac0455f4481a4054c1dfb75c7631f12d0b6069d7981c41ae",
+    "screening/realrepo_admission.py": "e517d43f6f288bbd1eb9467101698f9df894c2a47e86414f12ada6b80d2ffd75",
+    "screening/realrepo_plan.py": "e8cfbc2bc00b0fc99a93db676a538eb230b22545f60f4bc5a3861eba0cae3c3b",
+    "screening/realrepo_grade.py": "c406dcd70dc3194ca92645cc1b6356554d27b7bee37cb651fdc18e898a664fa9",
+    "screening/pygraph/requirements.txt": "403b22c0f0db4c9aaf7976f7cd9691e68c9e9a9c84eb8d8161b314a7667c229b",
+    "live_slot.py": "29fb1dcb9fbc845638c3268916913a069ccc6752e1fb1405320fa27da226decb"
+  }
+}

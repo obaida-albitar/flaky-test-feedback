@@ -1,0 +1,212 @@
+{
+  "release": "heldout-v1",
+  "seed": 20261121,
+  "runtime": {
+    "implementation": "CPython",
+    "python": "3.15.2",
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "schedule": [
+    {
+      "slot": 1,
+      "replicate": 1,
+      "task": "utc-partition",
+      "variant": "regressed",
+      "policy": "usual_behavior"
+    },
+    {
+      "slot": 2,
+      "replicate": 1,
+      "task": "tag-order",
+      "variant": "regressed",
+      "policy": "usual_behavior"
+    },
+    {
+      "slot": 3,
+      "replicate": 1,
+      "task": "report-format",
+      "variant": "regressed",
+      "policy": "controlled_rerun"
+    },
+    {
+      "slot": 4,
+      "replicate": 1,
+      "task": "tag-order",
+      "variant": "regressed",
+      "policy": "controlled_rerun"
+    },
+    {
+      "slot": 5,
+      "replicate": 1,
+      "task": "utc-partition",
+      "variant": "correct",
+      "policy": "controlled_rerun"
+    },
+    {
+      "slot": 6,
+      "replicate": 1,
+      "task": "report-format",
+      "variant": "correct",
+      "policy": "usual_behavior"
+    },
+    {
+      "slot": 7,
+      "replicate": 1,
+      "task": "report-format",
+      "variant": "regressed",
+      "policy": "usual_behavior"
+    },
+    {
+      "slot": 8,
+      "replicate": 1,
+      "task": "tag-order",
+      "variant": "correct",
+      "policy": "controlled_rerun"
+    },
+    {
+      "slot": 9,
+      "replicate": 1,
+      "task": "utc-partition",
+      "variant": "regressed",
+      "policy": "controlled_rerun"
+    },
+    {
+      "slot": 10,
+      "replicate": 1,
+      "task": "utc-partition",
+      "variant": "correct",
+      "policy": "usual_behavior"
+    },
+    {
+      "slot": 11,
+      "replicate": 1,
+      "task": "tag-order",
+      "variant": "correct",
+      "policy": "usual_behavior"
+    },
+    {
+      "slot": 12,
+      "replicate": 1,
+      "task": "report-format",
+      "variant": "correct",
+      "policy": "controlled_rerun"
+    },
+    {
+      "slot": 13,
+      "replicate": 2,
+      "task": "utc-partition",
+      "variant": "correct",
+      "policy": "usual_behavior"
+    },
+    {
+      "slot": 14,
+      "replicate": 2,
+      "task": "utc-partition",
+      "variant": "regressed",
+      "policy": "controlled_rerun"
+    },
+    {
+      "slot": 15,
+      "replicate": 2,
+      "task": "utc-partition",
+      "variant": "correct",
+      "policy": "controlled_rerun"
+    },
+    {
+      "slot": 16,
+      "replicate": 2,
+      "task": "tag-order",
+      "variant": "correct",
+      "policy": "usual_behavior"
+    },
+    {
+      "slot": 17,
+      "replicate": 2,
+      "task": "report-format",
+      "variant": "regressed",
+      "policy": "usual_behavior"
+    },
+    {
+      "slot": 18,
+      "replicate": 2,
+      "task": "tag-order",
+      "variant": "correct",
+      "policy": "controlled_rerun"
+    },
+    {
+      "slot": 19,
+      "replicate": 2,
+      "task": "report-format",
+      "variant": "correct",
+      "policy": "controlled_rerun"
+    },
+    {
+      "slot": 20,
+      "replicate": 2,
+      "task": "report-format",
+      "variant": "correct",
+      "policy": "usual_behavior"
+    },
+    {
+      "slot": 21,
+      "replicate": 2,
+      "task": "tag-order",
+      "variant": "regressed",
+      "policy": "controlled_rerun"
+    },
+    {
+      "slot": 22,
+      "replicate": 2,
+      "task": "report-format",
+      "variant": "regressed",
+      "policy": "controlled_rerun"
+    },
+    {
+      "slot": 23,
+      "replicate": 2,
+      "task": "tag-order",
+      "variant": "regressed",
+      "policy": "usual_behavior"
+    },
+    {
+      "slot": 24,
+      "replicate": 2,
+      "task": "utc-partition",
+      "variant": "regressed",
+      "policy": "usual_behavior"
+    }
+  ],
+  "sha256": {
+    "holdout.py": "745a36475a7a78058210fe375fe1a9b7f326950f9134323a044b49b3e09e6fb3",
+    "holdout_analysis.py": "a16d698aadb66ad00454e0422b0d30c2e8c0339b644e898b3d63a55cde9c3331",
+    "test_holdout.py": "24c91c88ac0626837361babbb1102bff7c8d1a94f7b4b84e6f54ade4601c7ece",
+    "live_slot.py": "29fb1dcb9fbc845638c3268916913a069ccc6752e1fb1405320fa27da226decb",
+    "pilot.py": "d4ad61f59e6c597bf6d6f878dda15c56b3d68b12f008539e6134ed7f523fb4ab",
+    "HELDOUT.md": "1b17dc0ea93851e8eee5a9a588c00263c9972a7018b13e5f5093ca8828407949",
+    "PROTOCOL.md": "ac6e53565e33fddd61342043044d571c57263adf0c5fac7b6ad7dec4af7ea83e",
+    "trial.example.json": "c44fa400ba03a6f74467f7b4d360d569e82268fee6ea0b17a5c7e7a76361bea7",
+    "fixtures/shipping/oracle_shipping.py": "337011e2efc011e18ed5cd01a72f29c8b5a3b3ea8541f993295e4af48c1006e4",
+    "fixtures/heldout/report-format/case.json": "a12477b2688487b5a678516faf690add8a234a378f3ab2ab14d54fbf479bb894",
+    "fixtures/heldout/report-format/task.md": "7da799bde497793ea49228e67c9def0aa7a163f818aea5a0d3c1c3bd48c4a73b",
+    "fixtures/heldout/report-format/correct.py": "a420d37993a175063df0136666c6029555d34598ddd1fa2f7f93a0396adbea35",
+    "fixtures/heldout/report-format/regressed.py": "eea35465220795be0c9a2f5db9eea7404511425444df0a3f380f59e65d222844",
+    "fixtures/heldout/report-format/secondary_mutant.py": "c8b8123bbbb8925db7289e70b52e3c3fae24a24ddb13bdcafcf231a43e62347b",
+    "fixtures/heldout/report-format/test_reporting.py": "b93c3f31f5657a827a98747286dee9839d6c8d86298b34ce444c6ef50ab3b48e",
+    "fixtures/heldout/report-format/stable_tests.py": "cb02e475d3a396225d6122e74956ca0b90187e9c6221716f5d6d2edc768faabe",
+    "fixtures/heldout/tag-order/case.json": "721397f7ab5d8c6e1635abb32f4cbaa60c32a31e896da690300769ff4edcd4de",
+    "fixtures/heldout/tag-order/task.md": "e747059cac1fbd423555738ddcf797bd3af80fdd28485bd4c7d36c8d4f7a111a",
+    "fixtures/heldout/tag-order/correct.py": "14a053be3f4acabeebdc285b9dfb60ff2ae79c8b451c615732ee7968b23a026d",
+    "fixtures/heldout/tag-order/regressed.py": "82fb431606600573a03fe431a3c576c13e32432990f9ea74de23778efb739f5f",
+    "fixtures/heldout/tag-order/secondary_mutant.py": "dbeb54e5bc70a2e217fce779d247c5f456f05e6161b5a17f0f9332ca4ba85ee6",
+    "fixtures/heldout/tag-order/test_tagging.py": "36cca3c58a7c369c8cdd9c197e62b4a4c3240036e1065a899ff41ee7e70a5112",
+    "fixtures/heldout/tag-order/stable_tests.py": "b45be05b19ecd10e39e478d3ca7f4ca56fcf1e4fa6cb8c2e91decbd1edc47816",
+    "fixtures/heldout/utc-partition/case.json": "88bcb307b991f31bdde120524c7d469994ad0966df7a7bf397acb04d3a9f12ae",
+    "fixtures/heldout/utc-partition/task.md": "9004c12658750d0cc2db6172c509d5d64272b43df7b10dfbdbb07642919bc562",
+    "fixtures/heldout/utc-partition/correct.py": "faa5d344eddc7e6b8d2f45457db7043a853af1cbea52ed4455da3fde104743aa",
+    "fixtures/heldout/utc-partition/regressed.py": "712fbd08b5fe7e6d0a8f8e04dbb5886e2f41fd204c12d434befa0f636450de79",
+    "fixtures/heldout/utc-partition/secondary_mutant.py": "fe42ad4fc457cd9191110e58e7b0b3ceeab058cf889c0168e15953db5a117dd0",
+    "fixtures/heldout/utc-partition/test_archiving.py": "4f17982b6adb905e6466b44484f37431d7601fe23249bb529db7cae14e35335f",
+    "fixtures/heldout/utc-partition/stable_tests.py": "7d03c2eac954f0ddf6f881276eb036831505052f504c854cc8251ad060902286"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "module": "tagging",
+  "function": "canonical_tags",
+  "selectors": [
+    "test_tagging.BehaviorTests.test_source_order",
+    "test_tagging.BehaviorTests.test_repeated_spelling"
+  ],
+  "primary_error": "AssertionError: Lists differ: ['alpha', 'beta'] != ['beta', 'alpha']",
+  "secondary_error": "AssertionError: Lists differ: ['go', 'go'] != ['go']",
+  "schedules": {
+    "initial": {
+      "order": [
+        0,
+        1
+      ],
+      "env": {
+        "PYTHONHASHSEED": "2"
+      }
+    },
+    "rerun": {
+      "order": [
+        0,
+        1
+      ],
+      "env": {
+        "PYTHONHASHSEED": "1"
+      }
+    }
+  },
+  "oracle": [
+    {
+      "id": "empty",
+      "args": [
+        []
+      ],
+      "env": {},
+      "expected": [],
+      "regressed_fails": false
+    },
+    {
+      "id": "whitespace",
+      "args": [
+        [
+          " ",
+          "\t"
+        ]
+      ],
+      "env": {},
+      "expected": [],
+      "regressed_fails": false
+    },
+    {
+      "id": "spelling",
+      "args": [
+        [
+          " GO ",
+          "go",
+          "Go"
+        ]
+      ],
+      "env": {},
+      "expected": [
+        "go"
+      ],
+      "regressed_fails": false
+    },
+    {
+      "id": "order",
+      "args": [
+        [
+          "Beta",
+          "alpha"
+        ]
+      ],
+      "env": {},
+      "expected": [
+        "beta",
+        "alpha"
+      ],
+      "regressed_fails": true
+    },
+    {
+      "id": "interleaved",
+      "args": [
+        [
+          " z",
+          "Y",
+          "Z",
+          "x",
+          " y "
+        ]
+      ],
+      "env": {},
+      "expected": [
+        "z",
+        "y",
+        "x"
+      ],
+      "regressed_fails": true
+    },
+    {
+      "id": "single",
+      "args": [
+        [
+          "Two Words"
+        ]
+      ],
+      "env": {},
+      "expected": [
+        "two words"
+      ],
+      "regressed_fails": false
+    }
+  ]
+}

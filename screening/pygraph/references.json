@@ -1,0 +1,68 @@
+{
+  "repository": "pygraph",
+  "revision": "e81c3a0f543f5bfcda1a603c6dcecde13d582c57",
+  "suite": "scripted stable reference tests",
+  "participant_sessions": 0,
+  "references": {
+    "correct": {
+      "initial": {
+        "executed": 2,
+        "status": "pass",
+        "failures": []
+      },
+      "rerun": {
+        "executed": 2,
+        "status": "pass",
+        "failures": []
+      }
+    },
+    "primary": {
+      "initial": {
+        "executed": 2,
+        "status": "fail",
+        "failures": [
+          {
+            "selector": "__tests__/test_simple_graph.py::TestSimpleGraph::test_num_vertex",
+            "site": "__tests__/test_simple_graph.py:15",
+            "assertion": "assert 2 == 1"
+          }
+        ]
+      },
+      "rerun": {
+        "executed": 2,
+        "status": "fail",
+        "failures": [
+          {
+            "selector": "__tests__/test_simple_graph.py::TestSimpleGraph::test_num_vertex",
+            "site": "__tests__/test_simple_graph.py:15",
+            "assertion": "assert 2 == 1"
+          }
+        ]
+      }
+    },
+    "secondary": {
+      "initial": {
+        "executed": 2,
+        "status": "fail",
+        "failures": [
+          {
+            "selector": "__tests__/test_simple_graph.py::TestSimpleGraph::test_add_vertex",
+            "site": "__tests__/test_simple_graph.py:20",
+            "assertion": "AssertionError: assert 'Vertex b' == 'V\u00e9rtice b'"
+          }
+        ]
+      },
+      "rerun": {
+        "executed": 2,
+        "status": "fail",
+        "failures": [
+          {
+            "selector": "__tests__/test_simple_graph.py::TestSimpleGraph::test_add_vertex",
+            "site": "__tests__/test_simple_graph.py:20",
+            "assertion": "AssertionError: assert 'Vertex b' == 'V\u00e9rtice b'"
+          }
+        ]
+      }
+    }
+  }
+}

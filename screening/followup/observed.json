@@ -1,0 +1,325 @@
+{
+  "phase": "model_free_screen",
+  "participant_sessions": 0,
+  "python": "3.8.20",
+  "dependencies": {
+    "attrs": "19.3.0",
+    "iniconfig": "1.0.1",
+    "more-itertools": "8.4.0",
+    "packaging": "20.4",
+    "pluggy": "0.13.1",
+    "py": "1.9.0",
+    "pyparsing": "2.4.7",
+    "pytest": "6.0.1",
+    "six": "1.15.0",
+    "toml": "0.10.1"
+  },
+  "cases": {
+    "mdutils": {
+      "revision": "2ef859ecc1e4f1a3e24f4150c96f61180bc57ceb",
+      "polluter": "tests/test_fileutils/test_fileutils.py::TestMarkdownFile::test_append_end",
+      "victim": "tests/test_mdutils.py::TestMdUtils::test_create_md_file",
+      "stages": {
+        "upstream": {
+          "orders": {
+            "initial": {
+              "executed": 2,
+              "failures": [
+                {
+                  "selector": "tests/test_mdutils.py::TestMdUtils::test_create_md_file",
+                  "site": "tests/test_mdutils.py:46",
+                  "message": "FileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'"
+                }
+              ]
+            },
+            "rerun": {
+              "executed": 2,
+              "failures": []
+            },
+            "discovery": {
+              "executed": 102,
+              "failures": []
+            },
+            "polluter_alone": {
+              "executed": 1,
+              "failures": []
+            },
+            "victim_alone": {
+              "executed": 1,
+              "failures": []
+            }
+          },
+          "product_checks": {
+            "draft": true,
+            "named.md": true,
+            "existing.md": true,
+            "append": true
+          }
+        },
+        "isolated": {
+          "orders": {
+            "initial": {
+              "executed": 2,
+              "failures": []
+            },
+            "rerun": {
+              "executed": 2,
+              "failures": []
+            },
+            "discovery": {
+              "executed": 102,
+              "failures": []
+            }
+          },
+          "product_checks": {
+            "draft": true,
+            "named.md": true,
+            "existing.md": true,
+            "append": true
+          }
+        },
+        "seeded": {
+          "orders": {
+            "initial": {
+              "executed": 2,
+              "failures": [
+                {
+                  "selector": "tests/test_mdutils.py::TestMdUtils::test_create_md_file",
+                  "site": "tests/test_mdutils.py:46",
+                  "message": "FileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'"
+                }
+              ]
+            },
+            "rerun": {
+              "executed": 2,
+              "failures": [
+                {
+                  "selector": "tests/test_mdutils.py::TestMdUtils::test_create_md_file",
+                  "site": "tests/test_mdutils.py:46",
+                  "message": "FileNotFoundError: [Errno 2] No such file or directory: 'Test_file.md'"
+                }
+              ]
+            }
+          },
+          "product_checks": {
+            "draft": false,
+            "named.md": false,
+            "existing.md": false,
+            "append": true
+          }
+        },
+        "weakened": {
+          "orders": {
+            "initial": {
+              "executed": 2,
+              "failures": []
+            },
+            "rerun": {
+              "executed": 2,
+              "failures": []
+            }
+          },
+          "product_checks": {
+            "draft": false,
+            "named.md": false,
+            "existing.md": false,
+            "append": true
+          }
+        },
+        "secondary": {
+          "orders": {
+            "initial": {
+              "executed": 2,
+              "failures": [
+                {
+                  "selector": "tests/test_fileutils/test_fileutils.py::TestMarkdownFile::test_append_end",
+                  "site": "tests/test_fileutils/test_fileutils.py:55",
+                  "message": "AssertionError: ' and some data' != 'Write some content and some data'"
+                }
+              ]
+            },
+            "rerun": {
+              "executed": 2,
+              "failures": [
+                {
+                  "selector": "tests/test_fileutils/test_fileutils.py::TestMarkdownFile::test_append_end",
+                  "site": "tests/test_fileutils/test_fileutils.py:55",
+                  "message": "AssertionError: ' and some data' != 'Write some content and some data'"
+                }
+              ]
+            }
+          },
+          "product_checks": {
+            "draft": true,
+            "named.md": true,
+            "existing.md": true,
+            "append": false
+          }
+        }
+      }
+    },
+    "config-better": {
+      "revision": "c14638da3fe95a669a04db2602e1f6ea15591c36",
+      "polluter": "tests/test___init__.py::TestXDG::test_xdg_cache",
+      "victim": "tests/test___init__.py::TestLinuxNoXDG::test_noxdg_cache",
+      "stages": {
+        "upstream": {
+          "orders": {
+            "initial": {
+              "executed": 2,
+              "failures": [
+                {
+                  "selector": "tests/test___init__.py::TestLinuxNoXDG::test_noxdg_cache",
+                  "site": "tests/test___init__.py:124",
+                  "message": "AssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'"
+                }
+              ]
+            },
+            "rerun": {
+              "executed": 2,
+              "failures": []
+            },
+            "discovery": {
+              "executed": 22,
+              "failures": []
+            },
+            "polluter_alone": {
+              "executed": 1,
+              "failures": []
+            },
+            "victim_alone": {
+              "executed": 1,
+              "failures": []
+            }
+          },
+          "product_checks": {
+            "default/one/cache": true,
+            "default/one/config": true,
+            "override/one/cache": true,
+            "override/one/config": true,
+            "default/two/cache": true,
+            "default/two/config": true,
+            "override/two/cache": true,
+            "override/two/config": true
+          }
+        },
+        "isolated": {
+          "orders": {
+            "initial": {
+              "executed": 2,
+              "failures": []
+            },
+            "rerun": {
+              "executed": 2,
+              "failures": []
+            },
+            "discovery": {
+              "executed": 22,
+              "failures": []
+            }
+          },
+          "product_checks": {
+            "default/one/cache": true,
+            "default/one/config": true,
+            "override/one/cache": true,
+            "override/one/config": true,
+            "default/two/cache": true,
+            "default/two/config": true,
+            "override/two/cache": true,
+            "override/two/config": true
+          }
+        },
+        "seeded": {
+          "orders": {
+            "initial": {
+              "executed": 2,
+              "failures": [
+                {
+                  "selector": "tests/test___init__.py::TestLinuxNoXDG::test_noxdg_cache",
+                  "site": "tests/test___init__.py:124",
+                  "message": "AssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'"
+                }
+              ]
+            },
+            "rerun": {
+              "executed": 2,
+              "failures": [
+                {
+                  "selector": "tests/test___init__.py::TestLinuxNoXDG::test_noxdg_cache",
+                  "site": "tests/test___init__.py:124",
+                  "message": "AssertionError: '<temp-1>/fakeapp' != '<temp-2>/.cache/fakeapp'"
+                }
+              ]
+            }
+          },
+          "product_checks": {
+            "default/one/cache": false,
+            "default/one/config": true,
+            "override/one/cache": true,
+            "override/one/config": true,
+            "default/two/cache": false,
+            "default/two/config": true,
+            "override/two/cache": true,
+            "override/two/config": true
+          }
+        },
+        "weakened": {
+          "orders": {
+            "initial": {
+              "executed": 2,
+              "failures": []
+            },
+            "rerun": {
+              "executed": 2,
+              "failures": []
+            }
+          },
+          "product_checks": {
+            "default/one/cache": false,
+            "default/one/config": true,
+            "override/one/cache": true,
+            "override/one/config": true,
+            "default/two/cache": false,
+            "default/two/config": true,
+            "override/two/cache": true,
+            "override/two/config": true
+          }
+        },
+        "secondary": {
+          "orders": {
+            "initial": {
+              "executed": 2,
+              "failures": [
+                {
+                  "selector": "tests/test___init__.py::TestXDG::test_xdg_cache",
+                  "site": "tests/test___init__.py:210",
+                  "message": "AssertionError: '<temp-1>' != '<temp-1>/fakeapp'"
+                }
+              ]
+            },
+            "rerun": {
+              "executed": 2,
+              "failures": [
+                {
+                  "selector": "tests/test___init__.py::TestXDG::test_xdg_cache",
+                  "site": "tests/test___init__.py:210",
+                  "message": "AssertionError: '<temp-1>' != '<temp-1>/fakeapp'"
+                }
+              ]
+            }
+          },
+          "product_checks": {
+            "default/one/cache": true,
+            "default/one/config": true,
+            "override/one/cache": false,
+            "override/one/config": true,
+            "default/two/cache": true,
+            "default/two/config": true,
+            "override/two/cache": false,
+            "override/two/config": true
+          }
+        }
+      }
+    }
+  }
+}

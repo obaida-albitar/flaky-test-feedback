@@ -1,0 +1,109 @@
+{
+  "module": "archiving",
+  "function": "archive_day",
+  "selectors": [
+    "test_archiving.BehaviorTests.test_month_start",
+    "test_archiving.BehaviorTests.test_leap_day"
+  ],
+  "primary_error": "AssertionError: '2024-02-29' != '2024-03-01'",
+  "secondary_error": "AssertionError: '2024-02-28' != '2024-02-29'",
+  "schedules": {
+    "initial": {
+      "order": [
+        0,
+        1
+      ],
+      "env": {
+        "TZ": "UTC-02"
+      }
+    },
+    "rerun": {
+      "order": [
+        0,
+        1
+      ],
+      "env": {
+        "TZ": "UTC0"
+      }
+    }
+  },
+  "oracle": [
+    {
+      "id": "epoch",
+      "args": [
+        0
+      ],
+      "env": {
+        "TZ": "UTC0"
+      },
+      "expected": "1970-01-01",
+      "regressed_fails": true
+    },
+    {
+      "id": "month-start-east",
+      "args": [
+        1709253000
+      ],
+      "env": {
+        "TZ": "UTC-02"
+      },
+      "expected": "2024-03-01",
+      "regressed_fails": true
+    },
+    {
+      "id": "month-start-west",
+      "args": [
+        1709253000
+      ],
+      "env": {
+        "TZ": "UTC+08"
+      },
+      "expected": "2024-03-01",
+      "regressed_fails": true
+    },
+    {
+      "id": "leap-noon",
+      "args": [
+        1709208000
+      ],
+      "env": {
+        "TZ": "UTC0"
+      },
+      "expected": "2024-02-29",
+      "regressed_fails": false
+    },
+    {
+      "id": "year-end",
+      "args": [
+        1767225599
+      ],
+      "env": {
+        "TZ": "UTC-02"
+      },
+      "expected": "2025-12-31",
+      "regressed_fails": false
+    },
+    {
+      "id": "new-year",
+      "args": [
+        1924992000
+      ],
+      "env": {
+        "TZ": "UTC+03"
+      },
+      "expected": "2031-01-01",
+      "regressed_fails": true
+    },
+    {
+      "id": "far-future",
+      "args": [
+        4102401600
+      ],
+      "env": {
+        "TZ": "UTC0"
+      },
+      "expected": "2099-12-31",
+      "regressed_fails": false
+    }
+  ]
+}

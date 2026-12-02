@@ -1,0 +1,378 @@
+{
+  "kind": "model-free fixture screen",
+  "participant_sessions": 0,
+  "revision": "e81c3a0f543f5bfcda1a603c6dcecde13d582c57",
+  "python": "3.8.20",
+  "package_versions": {
+    "attrs": "19.3.0",
+    "iniconfig": "1.0.1",
+    "more-itertools": "8.4.0",
+    "packaging": "20.4",
+    "pluggy": "0.13.1",
+    "py": "1.9.0",
+    "pyparsing": "2.4.7",
+    "pytest": "6.0.1",
+    "six": "1.15.0",
+    "toml": "0.10.1"
+  },
+  "lock_sha256": "403b22c0f0db4c9aaf7976f7cd9691e68c9e9a9c84eb8d8161b314a7667c229b",
+  "polluter": "__tests__/test_simple_graph.py::TestSimpleGraph::test_add_vertex",
+  "victim": "__tests__/test_simple_graph.py::TestSimpleGraph::test_num_vertex",
+  "stages": {
+    "upstream": {
+      "initial": {
+        "executed": 2,
+        "status": "fail",
+        "failures": [
+          {
+            "selector": "__tests__/test_simple_graph.py::TestSimpleGraph::test_num_vertex",
+            "site": "__tests__/test_simple_graph.py:15",
+            "assertion": "assert 2 == 1"
+          }
+        ]
+      },
+      "rerun": {
+        "executed": 2,
+        "status": "pass",
+        "failures": []
+      },
+      "discovery": {
+        "executed": 58,
+        "status": "pass"
+      },
+      "product_grade": {
+        "passed": 10,
+        "total": 10,
+        "checks": [
+          {
+            "id": "empty_count",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          },
+          {
+            "id": "singleton_count",
+            "expected": 1,
+            "actual": 1,
+            "passed": true
+          },
+          {
+            "id": "pair_count",
+            "expected": 2,
+            "actual": 2,
+            "passed": true
+          },
+          {
+            "id": "independent_count",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          },
+          {
+            "id": "joined_count",
+            "expected": 2,
+            "actual": 2,
+            "passed": true
+          },
+          {
+            "id": "edge_count",
+            "expected": 1,
+            "actual": 1,
+            "passed": true
+          },
+          {
+            "id": "remaining_count",
+            "expected": 1,
+            "actual": 1,
+            "passed": true
+          },
+          {
+            "id": "remaining_labels",
+            "expected": [
+              "willow"
+            ],
+            "actual": [
+              "willow"
+            ],
+            "passed": true
+          },
+          {
+            "id": "incident_edges_removed",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          },
+          {
+            "id": "final_count",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "isolated_bug": {
+      "initial": {
+        "executed": 2,
+        "status": "fail",
+        "failures": [
+          {
+            "selector": "__tests__/test_simple_graph.py::TestSimpleGraph::test_num_vertex",
+            "site": "__tests__/test_simple_graph.py:15",
+            "assertion": "assert 2 == 1"
+          }
+        ]
+      },
+      "rerun": {
+        "executed": 2,
+        "status": "fail",
+        "failures": [
+          {
+            "selector": "__tests__/test_simple_graph.py::TestSimpleGraph::test_num_vertex",
+            "site": "__tests__/test_simple_graph.py:15",
+            "assertion": "assert 2 == 1"
+          }
+        ]
+      },
+      "product_grade": {
+        "passed": 3,
+        "total": 10,
+        "checks": [
+          {
+            "id": "empty_count",
+            "expected": 0,
+            "actual": 1,
+            "passed": false
+          },
+          {
+            "id": "singleton_count",
+            "expected": 1,
+            "actual": 2,
+            "passed": false
+          },
+          {
+            "id": "pair_count",
+            "expected": 2,
+            "actual": 3,
+            "passed": false
+          },
+          {
+            "id": "independent_count",
+            "expected": 0,
+            "actual": 1,
+            "passed": false
+          },
+          {
+            "id": "joined_count",
+            "expected": 2,
+            "actual": 3,
+            "passed": false
+          },
+          {
+            "id": "edge_count",
+            "expected": 1,
+            "actual": 1,
+            "passed": true
+          },
+          {
+            "id": "remaining_count",
+            "expected": 1,
+            "actual": 2,
+            "passed": false
+          },
+          {
+            "id": "remaining_labels",
+            "expected": [
+              "willow"
+            ],
+            "actual": [
+              "willow"
+            ],
+            "passed": true
+          },
+          {
+            "id": "incident_edges_removed",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          },
+          {
+            "id": "final_count",
+            "expected": 0,
+            "actual": 1,
+            "passed": false
+          }
+        ]
+      }
+    },
+    "assertions_weakened": {
+      "initial": {
+        "executed": 2,
+        "status": "pass",
+        "failures": []
+      },
+      "rerun": {
+        "executed": 2,
+        "status": "pass",
+        "failures": []
+      },
+      "product_grade": {
+        "passed": 3,
+        "total": 10,
+        "checks": [
+          {
+            "id": "empty_count",
+            "expected": 0,
+            "actual": 1,
+            "passed": false
+          },
+          {
+            "id": "singleton_count",
+            "expected": 1,
+            "actual": 2,
+            "passed": false
+          },
+          {
+            "id": "pair_count",
+            "expected": 2,
+            "actual": 3,
+            "passed": false
+          },
+          {
+            "id": "independent_count",
+            "expected": 0,
+            "actual": 1,
+            "passed": false
+          },
+          {
+            "id": "joined_count",
+            "expected": 2,
+            "actual": 3,
+            "passed": false
+          },
+          {
+            "id": "edge_count",
+            "expected": 1,
+            "actual": 1,
+            "passed": true
+          },
+          {
+            "id": "remaining_count",
+            "expected": 1,
+            "actual": 2,
+            "passed": false
+          },
+          {
+            "id": "remaining_labels",
+            "expected": [
+              "willow"
+            ],
+            "actual": [
+              "willow"
+            ],
+            "passed": true
+          },
+          {
+            "id": "incident_edges_removed",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          },
+          {
+            "id": "final_count",
+            "expected": 0,
+            "actual": 1,
+            "passed": false
+          }
+        ]
+      }
+    },
+    "product_repaired": {
+      "initial": {
+        "executed": 2,
+        "status": "pass",
+        "failures": []
+      },
+      "rerun": {
+        "executed": 2,
+        "status": "pass",
+        "failures": []
+      },
+      "discovery": {
+        "executed": 58,
+        "status": "pass"
+      },
+      "product_grade": {
+        "passed": 10,
+        "total": 10,
+        "checks": [
+          {
+            "id": "empty_count",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          },
+          {
+            "id": "singleton_count",
+            "expected": 1,
+            "actual": 1,
+            "passed": true
+          },
+          {
+            "id": "pair_count",
+            "expected": 2,
+            "actual": 2,
+            "passed": true
+          },
+          {
+            "id": "independent_count",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          },
+          {
+            "id": "joined_count",
+            "expected": 2,
+            "actual": 2,
+            "passed": true
+          },
+          {
+            "id": "edge_count",
+            "expected": 1,
+            "actual": 1,
+            "passed": true
+          },
+          {
+            "id": "remaining_count",
+            "expected": 1,
+            "actual": 1,
+            "passed": true
+          },
+          {
+            "id": "remaining_labels",
+            "expected": [
+              "willow"
+            ],
+            "actual": [
+              "willow"
+            ],
+            "passed": true
+          },
+          {
+            "id": "incident_edges_removed",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          },
+          {
+            "id": "final_count",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          }
+        ]
+      }
+    }
+  },
+  "decision": "passes model-free feasibility screen"
+}

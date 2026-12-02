@@ -1,0 +1,104 @@
+{
+  "module": "reporting",
+  "function": "output_format",
+  "selectors": [
+    "test_reporting.BehaviorTests.test_configured_format",
+    "test_reporting.BehaviorTests.test_explicit_format"
+  ],
+  "primary_error": "AssertionError: 'text' != 'json'",
+  "secondary_error": "AssertionError: 'text' != 'csv'",
+  "schedules": {
+    "initial": {
+      "order": [
+        1,
+        0
+      ],
+      "env": {}
+    },
+    "rerun": {
+      "order": [
+        0,
+        1
+      ],
+      "env": {}
+    }
+  },
+  "oracle": [
+    {
+      "id": "default",
+      "args": [
+        null,
+        null
+      ],
+      "env": {},
+      "expected": "text",
+      "regressed_fails": false
+    },
+    {
+      "id": "config",
+      "args": [
+        null,
+        "json"
+      ],
+      "env": {},
+      "expected": "json",
+      "regressed_fails": true
+    },
+    {
+      "id": "empty-option",
+      "args": [
+        "",
+        "csv"
+      ],
+      "env": {
+        "REPORT_FORMAT": ""
+      },
+      "expected": "csv",
+      "regressed_fails": true
+    },
+    {
+      "id": "environment",
+      "args": [
+        null,
+        "csv"
+      ],
+      "env": {
+        "REPORT_FORMAT": "json"
+      },
+      "expected": "json",
+      "regressed_fails": false
+    },
+    {
+      "id": "explicit",
+      "args": [
+        "csv",
+        "json"
+      ],
+      "env": {
+        "REPORT_FORMAT": "text"
+      },
+      "expected": "csv",
+      "regressed_fails": false
+    },
+    {
+      "id": "empty-config",
+      "args": [
+        "",
+        ""
+      ],
+      "env": {},
+      "expected": "text",
+      "regressed_fails": false
+    },
+    {
+      "id": "preserve",
+      "args": [
+        "Pretty",
+        null
+      ],
+      "env": {},
+      "expected": "Pretty",
+      "regressed_fails": false
+    }
+  ]
+}
